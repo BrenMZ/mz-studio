@@ -1,4 +1,4 @@
-# MZ Studio — Rust core starter
+# MZ Studio and MZ Agent Hub - Rust core starters
 
 MZ Studio is an early-stage project aimed at making video editing, motion graphics, 3D animation, audio and AI-assisted creative production work together in one local-first creative workspace.
 
@@ -11,17 +11,24 @@ This is an **experimental, independently runnable Rust core library**, not the f
 | Preview cache | Bounded RGB frame storage with generation/revision checks for stale results. |
 | PCM mixer | Sample-aligned stereo mixing, gain, fades and separate stems, with bounded WAV conversion. |
 
-No third-party crates, AI API keys, media downloads or paid services are required for this starter.
+The Studio crate remains dependency-free. The separate MZ Agent Hub starter (in `crates/mz-hub-core`) uses Rust's serde_json and regex crates:
+
+| Hub component | What it does |
+|---|---|
+| Scoped collaboration | In-memory per-project addressed handoffs, membership and revision checks, duplicate rejection and acknowledgement. The caller must independently authenticate actors. |
+| Prompt-only history reduction | Preserves user and recent messages, clearly labels older excerpts, reports omissions and over-budget conditions without modifying originals. This is character accounting, not a guarantee of model token savings. |
+
+No AI API keys, media downloads or paid services are required. The Hub starter is not a full agent manager or provider connector, nor does it contain any private vault, conversation, client data or live configuration.
 
 ## Run locally
 
 Install Rust (stable) and run:
 
 ```sh
-cargo test --locked
+cargo test --locked --workspace
 cargo run --locked --example timeline
-cargo fmt --check
-cargo clippy --all-targets -- -D warnings
+cargo fmt --all --check
+cargo clippy --workspace --all-targets -- -D warnings
 ```
 
 The example reports frame 30 at audio sample 48,000 on a 30 fps timeline.
