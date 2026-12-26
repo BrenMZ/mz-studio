@@ -7,7 +7,3 @@ license = "MIT"
 description = "Experimental local-first timeline, preview, and PCM utilities for MZ Studio"
 publish = false
 [dependencies]
-
-[workspace]
-members = ["crates/mz-hub-core"]
-resolver = "2"
