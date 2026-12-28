@@ -59,4 +59,11 @@ These are documented external tools, installed skill sources, and research/desig
 | [risingjerry/motion-skill](https://github.com/risingjerry/motion-skill) | Motion design reference | [Contributors](https://github.com/risingjerry/motion-skill/graphs/contributors) |
 | [TheMarco/claude-music-video](https://github.com/TheMarco/claude-music-video) | Music-video research reference | [Contributors](https://github.com/TheMarco/claude-music-video/graphs/contributors) |
 
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Local workflow reference, no hosted service integration | [Contributors](https://github.com/nexu-io/openmotion/graphs/contributors) |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Separate GPL-licensed procedural 3D reference; not linked into this MIT library | [Contributors](https://github.com/wrong-nebula/sculta/graphs/contributors) |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Technical illustration design reference | [Contributors](https://github.com/wheresryan22/anatomy/graphs/contributors) |
+| [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | Original identity design guidance; third-party logo assets excluded | [Contributors](https://github.com/kaankiziltug/logo-design-skill/graphs/contributors) |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | Canvas workflow reference; separate production license required | [Contributors](https://github.com/tldraw/tldraw/graphs/contributors) |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | Rust-based editor study and benchmark reference | [Contributors](https://github.com/storytold/filmcraft/graphs/contributors) |
+
 We thank the maintainers and contributors of the projects above. Direct MZ contributors are attributed through authentic Git commits and pull requests. Contributions to upstream repositories are not MZ commits. This is an initial verified reference catalog, not an exhaustive third-party dependency or license audit of the private applications.

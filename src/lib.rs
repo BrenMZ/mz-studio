@@ -9,6 +9,7 @@ impl fmt::Display for EnvelopeError {
 }
 impl Error for EnvelopeError {}
 pub mod audio_mix;
+pub mod color_scopes;
 pub mod music_clock;
 pub mod preview_cache;
 pub mod preview_transport;
